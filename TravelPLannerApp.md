@@ -4,9 +4,9 @@ This is my 3rd Year final project for software development. For my project I hav
 
 ## Architecture  
 The application will allow a user to enter various details about their trip such as flight number, times etc. hotel booking information, transfer information.  
-The app will have a side-menu which will display all the current trips that are to take place, a button to add a new trip.
+The app will have a button to add a new trip.
 When the user enters a new trip they will be asked to enter various details about the trip.  
 An edit button option will be available within the trip itinerary to allow users to change any details in unforeseen circumstances.  
 A button which will open a separate area to allow a user to enter details of what they wish to do on their trip and add details of locations, price, tickets etc.  
-The user will also be asked to create an account in order to store data of their trips.  
+
 
