@@ -10,7 +10,7 @@ The application will allow a user to enter various details about their trip such
 The app will have a button to add a new trip.
 When the user enters a new trip they will be asked to enter various details about the trip.  
 An edit button option will be available within the trip itinerary to allow users to change any details in unforeseen circumstances.  
-A button which will open a separate area to allow a user to enter details of what they wish to do on their trip and add details of locations, price, tickets etc.  
+ 
 
 ## Technology used 
 Ionic 2 framework using the brackets software.   
