@@ -8,3 +8,4 @@ Welcome to the TravelPLannerApp wiki!
 * https://forum.ionicframework.com/t/ionic2-button-on-right-side-in-navbar/44300
 * https://ionicframework.com/docs/v2/api/components/item/ItemOptions/
 * https://ionicframework.com/docs/v2/api/components/alert/AlertController/
+* https://forum.ionicframework.com/t/list-with-transparent-background-on-top-of-image-background/55798/2
