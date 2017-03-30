@@ -1,7 +1,4 @@
 
-## System Requirements
-Ionic, cordova and node.js installed through the command prompt.   
-
 ## Architecture  
 The application will allow a user to enter various details about their trip such as flight number, times etc. hotel booking information, transfer information.  
 The app will have a button to add a new trip.
