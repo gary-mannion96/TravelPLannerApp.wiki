@@ -1,4 +1,18 @@
-Welcome to the TravelPLannerApp wiki!
+# Index
+
+>[Introduction](https://github.com/Gazza1996/TravelPLannerApp/wiki/Introduction)
+
+>[Architecture](https://github.com/Gazza1996/TravelPLannerApp/wiki/Architecture)  
+
+>[Design-Methodology](https://github.com/Gazza1996/TravelPLannerApp/wiki/Design-Methodolgy)  
+
+>[Limitations](https://github.com/Gazza1996/TravelPLannerApp/wiki/Limitations)  
+
+>[System Requirements](https://github.com/Gazza1996/TravelPLannerApp/wiki/System-Requirements)  
+
+>[Technology used](https://github.com/Gazza1996/TravelPLannerApp/wiki/Technology-used)  
+
+>[Conclusion](https://github.com/Gazza1996/TravelPLannerApp/wiki/Conclusion)  
 
 ## Links
 * http://ionicons.com/
