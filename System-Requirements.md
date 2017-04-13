@@ -14,6 +14,7 @@ Once you download this app you must then enter the following code to access the 
 Code: _____________  
 
 # Navigation
+>[Home](https://github.com/Gazza1996/TravelPLannerApp/wiki)
 
 >[Introduction](https://github.com/Gazza1996/TravelPLannerApp/wiki/Introduction)
 
@@ -22,8 +23,6 @@ Code: _____________
 >[Design-Methodology](https://github.com/Gazza1996/TravelPLannerApp/wiki/Design-Methodolgy)  
 
 >[Limitations](https://github.com/Gazza1996/TravelPLannerApp/wiki/Limitations)  
-
->[System Requirements](https://github.com/Gazza1996/TravelPLannerApp/wiki/System-Requirements)  
 
 >[Technology used](https://github.com/Gazza1996/TravelPLannerApp/wiki/Technology-used)  
 
