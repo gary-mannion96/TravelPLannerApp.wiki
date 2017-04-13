@@ -11,7 +11,7 @@ In order for this app to run on your computer you will need the following:
 If you wish to download this application for your android or ios device, you must download the ionic view app available on both Android and Apple stores.  
 
 Once you download this app you must then enter the following code to access the application.  
-Code: _____________  
+Code: 3DB4F44D
 
 # Navigation
 >[Home](https://github.com/Gazza1996/TravelPLannerApp/wiki)
