@@ -3,12 +3,11 @@ My design for this app is to be a simple interface so that the user can understa
 I will display a background image relating to something that is involved with a trip. 
 
 # Navigation
+>[Home](https://github.com/Gazza1996/TravelPLannerApp/wiki)
 
 >[Introduction](https://github.com/Gazza1996/TravelPLannerApp/wiki/Introduction)
 
 >[Architecture](https://github.com/Gazza1996/TravelPLannerApp/wiki/Architecture)  
-
->[Design-Methodology](https://github.com/Gazza1996/TravelPLannerApp/wiki/Design-Methodolgy)  
 
 >[Limitations](https://github.com/Gazza1996/TravelPLannerApp/wiki/Limitations)  
 
