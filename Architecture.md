@@ -7,10 +7,9 @@ An edit and delete button will be available within the trip itinerary to allow u
 
 
 # Navigation
+>[Home](https://github.com/Gazza1996/TravelPLannerApp/wiki)
 
->[Introduction](https://github.com/Gazza1996/TravelPLannerApp/wiki/Introduction)
-
->[Architecture](https://github.com/Gazza1996/TravelPLannerApp/wiki/Architecture)  
+>[Introduction](https://github.com/Gazza1996/TravelPLannerApp/wiki/Introduction) 
 
 >[Design-Methodology](https://github.com/Gazza1996/TravelPLannerApp/wiki/Design-Methodolgy)  
 
