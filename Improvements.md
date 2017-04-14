@@ -1,6 +1,9 @@
 
-## Limitations   
-> There is no login or registration required for this application so it is only possible to use it from one device.  
+## Improvements
+For future plans I would hope to implement the following updates  
+* `Add a login/register method to the application `  
+*`Implement link actions to travel websites e.g, TripAdvisor/Trivago/Ryanair etc`  
+*`Include a weather api for a user when they enter a destination for there trip` 
 
 # Navigation
 >[Home](https://github.com/Gazza1996/TravelPLannerApp/wiki)
