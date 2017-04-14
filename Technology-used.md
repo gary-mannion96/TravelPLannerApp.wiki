@@ -10,11 +10,9 @@ I decided to use Fire-Base as my database for this project as I research the bes
 
 >[Introduction](https://github.com/Gazza1996/TravelPLannerApp/wiki/Introduction)
 
->[Architecture](https://github.com/Gazza1996/TravelPLannerApp/wiki/Architecture)  
-
 >[Design-Methodology](https://github.com/Gazza1996/TravelPLannerApp/wiki/Design-Methodolgy)  
 
->[Limitations](https://github.com/Gazza1996/TravelPLannerApp/wiki/Limitations)  
+>[Improvements](https://github.com/Gazza1996/TravelPLannerApp/wiki/Improvements)  
 
 >[System Requirements](https://github.com/Gazza1996/TravelPLannerApp/wiki/System-Requirements)  
 
