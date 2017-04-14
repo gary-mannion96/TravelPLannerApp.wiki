@@ -21,9 +21,7 @@ I will display a background image relating to something that is involved with a 
 
 >[Introduction](https://github.com/Gazza1996/TravelPLannerApp/wiki/Introduction)
 
->[Architecture](https://github.com/Gazza1996/TravelPLannerApp/wiki/Architecture)  
-
->[Limitations](https://github.com/Gazza1996/TravelPLannerApp/wiki/Limitations)  
+>[Improvements](https://github.com/Gazza1996/TravelPLannerApp/wiki/Limitations)  
 
 >[System Requirements](https://github.com/Gazza1996/TravelPLannerApp/wiki/System-Requirements)  
 
