@@ -13,6 +13,14 @@ Write a short user guide for it.
 
 The application will be made using the ionic framework and the google Fire-base as my database.  
 
+The application will implement the following: 
+
+`1. Add a trip to the list`  
+`2. Edit trip details`  
+`3. Delete the trip from the list`  
+`4. About page with link to Github`  
+
+
 # Navigation
 >[Home](https://github.com/Gazza1996/TravelPLannerApp/wiki)
 
