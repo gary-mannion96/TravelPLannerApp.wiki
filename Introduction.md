@@ -28,6 +28,8 @@ The application will implement the following:
 
 >[System Requirements](https://github.com/Gazza1996/TravelPLannerApp/wiki/System-Requirements)  
 
+>[Design-Methodology](https://github.com/Gazza1996/TravelPLannerApp/wiki/Design-Methodolgy)
+
 >[Technology used](https://github.com/Gazza1996/TravelPLannerApp/wiki/Technology-used)  
 
 >[Conclusion](https://github.com/Gazza1996/TravelPLannerApp/wiki/Conclusion)  
