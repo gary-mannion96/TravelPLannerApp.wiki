@@ -24,9 +24,7 @@ The application will implement the following:
 # Navigation
 >[Home](https://github.com/Gazza1996/TravelPLannerApp/wiki)
 
->[Architecture](https://github.com/Gazza1996/TravelPLannerApp/wiki/Architecture)  
-
->[Limitations](https://github.com/Gazza1996/TravelPLannerApp/wiki/Limitations)  
+>[Improvements](https://github.com/Gazza1996/TravelPLannerApp/wiki/Limitations)  
 
 >[System Requirements](https://github.com/Gazza1996/TravelPLannerApp/wiki/System-Requirements)  
 
