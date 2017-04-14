@@ -21,11 +21,9 @@ Code: 3DB4F44D
 
 >[Introduction](https://github.com/Gazza1996/TravelPLannerApp/wiki/Introduction)
 
->[Architecture](https://github.com/Gazza1996/TravelPLannerApp/wiki/Architecture)  
-
 >[Design-Methodology](https://github.com/Gazza1996/TravelPLannerApp/wiki/Design-Methodolgy)  
 
->[Limitations](https://github.com/Gazza1996/TravelPLannerApp/wiki/Limitations)  
+>[Improvements](https://github.com/Gazza1996/TravelPLannerApp/wiki/Improvements)  
 
 >[Technology used](https://github.com/Gazza1996/TravelPLannerApp/wiki/Technology-used)  
 
