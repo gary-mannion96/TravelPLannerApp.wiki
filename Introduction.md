@@ -11,4 +11,17 @@ Write the software.
 Write documentation explaining how the application works.
 Write a short user guide for it.
 
-The application will be made using the ionic framework and the google Fire-base as my database. 
+The application will be made using the ionic framework and the google Fire-base as my database.  
+
+# Navigation
+>[Home](https://github.com/Gazza1996/TravelPLannerApp/wiki)
+
+>[Architecture](https://github.com/Gazza1996/TravelPLannerApp/wiki/Architecture)  
+
+>[Limitations](https://github.com/Gazza1996/TravelPLannerApp/wiki/Limitations)  
+
+>[System Requirements](https://github.com/Gazza1996/TravelPLannerApp/wiki/System-Requirements)  
+
+>[Technology used](https://github.com/Gazza1996/TravelPLannerApp/wiki/Technology-used)  
+
+>[Conclusion](https://github.com/Gazza1996/TravelPLannerApp/wiki/Conclusion)  
