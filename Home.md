@@ -2,8 +2,6 @@
 
 >[Introduction](https://github.com/Gazza1996/TravelPLannerApp/wiki/Introduction)
 
->[Architecture](https://github.com/Gazza1996/TravelPLannerApp/wiki/Architecture)  
-
 >[Design-Methodology](https://github.com/Gazza1996/TravelPLannerApp/wiki/Design-Methodolgy)  
 
 >[Improvements](https://github.com/Gazza1996/TravelPLannerApp/wiki/Limitations)  
