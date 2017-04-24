@@ -4,6 +4,12 @@
 
 >[Design-Methodology](https://github.com/Gazza1996/TravelPLannerApp/wiki/Design-Methodolgy)  
 
+>[Features](https://github.com/Gazza1996/TravelPLannerApp/wiki/Features)  
+
+>[Limitations](https://github.com/Gazza1996/TravelPLannerApp/wiki/Limitations)  
+
+>[References](https://github.com/Gazza1996/TravelPLannerApp/wiki/References)  
+
 >[Improvements](https://github.com/Gazza1996/TravelPLannerApp/wiki/Improvements)  
 
 >[System Requirements](https://github.com/Gazza1996/TravelPLannerApp/wiki/System-Requirements)  
