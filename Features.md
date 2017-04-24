@@ -5,14 +5,19 @@ I will display a background image relating to something that is involved with a 
 ## Screenshots of deployment on IOS device  
 
 **This shows how my app will look upon start-up**  
-<img width="300" src="https://github.com/Gazza1996/TravelPLannerApp/blob/master/wiki%20pics/2017-04-13%2017.33.20.png">  
+<img width="250" src="https://github.com/Gazza1996/TravelPLannerApp/blob/master/wiki%20pics/2017-04-13%2017.33.20.png">  
 
-<img width="200" src="https://github.com/Gazza1996/TravelPLannerApp/blob/master/wiki%20pics/2017-04-13%2017.33.25.png">
-<img width="200" src="https://github.com/Gazza1996/TravelPLannerApp/blob/master/wiki%20pics/2017-04-13%2017.33.30.png">  
-<img width="200" src="https://github.com/Gazza1996/TravelPLannerApp/blob/master/wiki%20pics/2017-04-13%2017.33.35.png">
-<img width="200" src="https://github.com/Gazza1996/TravelPLannerApp/blob/master/wiki%20pics/2017-04-13%2017.33.44.png">
+**Here is an example of how the user will enter their trip details**  
+<img width="250" src="https://github.com/Gazza1996/TravelPLannerApp/blob/master/wiki%20pics/2017-04-13%2017.33.25.png">  
 
+**Editing the details in a trip**  
+<img width="250" src="https://github.com/Gazza1996/TravelPLannerApp/blob/master/wiki%20pics/2017-04-13%2017.33.30.png">  
 
+**Deleting a trip**  
+<img width="250" src="https://github.com/Gazza1996/TravelPLannerApp/blob/master/wiki%20pics/2017-04-13%2017.33.35.png">  
+
+**Simple about page with github link**  
+<img width="250" src="https://github.com/Gazza1996/TravelPLannerApp/blob/master/wiki%20pics/2017-04-13%2017.33.44.png">  
 
 # Navigation
 >[Home](https://github.com/Gazza1996/TravelPLannerApp/wiki)
