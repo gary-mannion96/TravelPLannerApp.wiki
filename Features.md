@@ -3,14 +3,12 @@ My design for this app is to be a simple interface so that the user can understa
 I will display a background image relating to something that is involved with a trip.  
 
 ## Screenshots of deployment on IOS device  
-___________Front Page____________________________Enter a trip_________________________________Edit trip___________  
 
-<img width="200" src="https://github.com/Gazza1996/TravelPLannerApp/blob/master/wiki%20pics/2017-04-13%2017.33.20.png">
+**This shows how my app will look upon start-up**  
+<img width="300" src="https://github.com/Gazza1996/TravelPLannerApp/blob/master/wiki%20pics/2017-04-13%2017.33.20.png">  
+
 <img width="200" src="https://github.com/Gazza1996/TravelPLannerApp/blob/master/wiki%20pics/2017-04-13%2017.33.25.png">
 <img width="200" src="https://github.com/Gazza1996/TravelPLannerApp/blob/master/wiki%20pics/2017-04-13%2017.33.30.png">  
-
-_____________________Delete trip__________________________________About page____________________  
-
 <img width="200" src="https://github.com/Gazza1996/TravelPLannerApp/blob/master/wiki%20pics/2017-04-13%2017.33.35.png">
 <img width="200" src="https://github.com/Gazza1996/TravelPLannerApp/blob/master/wiki%20pics/2017-04-13%2017.33.44.png">
 
